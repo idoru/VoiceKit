@@ -1,0 +1,6 @@
+# Generated audio (local outputs of the AGENTS.md workflow)
+voice_refs/
+generated_tracks/
+*.wav
+
+.DS_Store
