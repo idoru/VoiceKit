@@ -49,7 +49,7 @@ clips go to `voice_refs/` and spoken lines to `generated_tracks/`.
 
 ## Licences
 
-This repository holds documentation only. The models are downloaded separately and keep their own
-licences, so check each model's page before using its output commercially. Fish Audio Drama 3 is
+The contents of this repository are released under the [MIT License](LICENSE). The repository holds
+documentation only; the models are downloaded separately and keep their own licences, so check each model's page before using its output commercially. Fish Audio Drama 3 is
 released under the
 [Fish Audio Community License](https://github.com/fishaudio/fish-speech/blob/main/LICENSE).
